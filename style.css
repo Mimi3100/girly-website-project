@@ -1,0 +1,141 @@
+/* General styles */
+
+body {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #ffe6f2;
+
+    color: #333;
+}
+
+/* Header */
+
+header {
+
+    background-color: #ff99cc;
+
+    padding: 20px;
+
+    text-align: center;
+}
+
+/* ID selector */
+
+#main-title {
+
+    color: white;
+
+    font-size: 40px;
+}
+
+/* Navigation */
+
+nav ul {
+
+    list-style: none;
+
+    padding: 0;
+}
+
+nav li {
+
+    display: inline;
+
+    margin: 10px;
+}
+
+nav a {
+
+    text-decoration: none;
+
+    color: white;
+
+    font-weight: bold;
+}
+
+/* Hero section */
+
+.hero {
+
+    padding: 40px;
+
+    text-align: center;
+}
+
+/* Cards section */
+
+.cards {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+/* Class selector */
+
+.card {
+
+    background-color: white;
+
+    width: 250px;
+
+    padding: 20px;
+
+    margin: 20px;
+
+    border: 3px solid pink;
+
+    border-radius: 15px;
+
+    box-shadow: 5px 5px 10px gray;
+
+    text-align: center;
+}
+
+/* Images */
+
+.card img {
+
+    width: 100%;
+
+    border-radius: 10px;
+
+    margin-bottom: 15px;
+}
+
+/* Footer */
+
+footer {
+
+    background-color: #ff99cc;
+
+    text-align: center;
+
+    padding: 15px;
+
+    color: white;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+
+    .cards {
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    #main-title {
+
+        font-size: 28px;
+    }
+}
